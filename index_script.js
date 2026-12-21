@@ -135,7 +135,9 @@ addEventListener('pointerdown',e=>{
   document.getElementById('hint').classList.add('off');
   for(let i=0;i<7;i++){const a=R()*TAU,d=R()*28*S;crumbs.push({x:e.clientX+Math.cos(a)*d,y:e.clientY+Math.sin(a)*d,t:0,ph:R()*9,life:30})}
 });
-const info={about:['About','Saya merupakan lulusan S1 Sistem Informasi dari Universitas Royal dengan IPK 3,56. Memiliki keahlian di bidang Web Development dan UI Design, serta ketertarikan dalam pengembangan game, baik dari sisi teknis menggunakan game engine maupun perancangan konsep permainan.'],contact:['Contact','Say hello at <a href="mailto:rizkihidayat.dlt@@example.com">rizkihidayat.dlt@gmail.com</a>.']};
+const info={about:['About','Saya merupakan lulusan S1 Sistem Informasi dari Universitas Royal dengan IPK 3,56. Memiliki keahlian di bidang Web Development dan UI Design, serta ketertarikan dalam pengembangan game, baik dari sisi teknis menggunakan game engine maupun perancangan konsep permainan.'],contact:['Contact','<a href="https://wa.me/6283143783244?text=Halo,%20saya%20tertarik%20dengan%20portofolio%20Anda." target="_blank">
+    Contact Me
+</a>']};
 function showHash(){const k=location.hash.slice(1),p=document.getElementById('panel');if(info[k]){p.querySelector('h2').textContent=info[k][0];p.querySelector('p').innerHTML=info[k][1];p.classList.add('on')}else p.classList.remove('on')}
 addEventListener('hashchange',showHash);showHash();addEventListener('resize',resize);resize();
 
